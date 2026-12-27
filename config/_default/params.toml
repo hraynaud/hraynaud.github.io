@@ -1,0 +1,23 @@
+# Sidebar profile. Replace every TODO before announcing the site.
+title = "TODO: your name"
+author = "TODO: your name"
+description = "TODO: one-line tagline"
+# profilePicture = "images/profile.jpg"  # TODO: add static/images/profile.jpg, then uncomment
+keywords = "llm evals, llm-as-judge, ai engineering"
+mainSections = ["post"]
+doNotLoadAnimations = false
+reversepagetitle = true
+readMore = true
+singleDateFormat = "January 2, 2006"
+indexDateFormat = "January 2, 2006"
+listDateFormat = "January 2, 2006"
+
+[[socialIcons]]
+icon = "fa-brands fa-github"
+title = "GitHub"
+url = "https://github.com/hraynaud"
+
+[[socialIcons]]
+icon = "fa-brands fa-linkedin"
+title = "LinkedIn"
+url = "https://www.linkedin.com/"  # TODO: your profile URL

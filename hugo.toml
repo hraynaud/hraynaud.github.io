@@ -1,0 +1,21 @@
+baseURL = "https://wesourcery.com/"
+locale = "en"
+title = "wesourcery"
+theme = "anatole"
+
+summarylength = 30
+enableRobotsTXT = true
+
+pygmentsUseClasses = true
+pygmentsCodeFences = true
+pygmentsCodefencesGuessSyntax = true
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[taxonomies]
+  category = "categories"
+  series = "series"
+  tag = "tags"
