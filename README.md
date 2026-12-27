@@ -4,6 +4,13 @@ Blog and portfolio, built with [Hugo](https://gohugo.io) and the
 [Anatole](https://github.com/lxndrblz/anatole) theme, deployed to GitHub Pages at
 <https://wesourcery.com>.
 
+## Requirements
+
+- Hugo extended 0.173.2 or later (`brew install hugo`)
+- Dart Sass, which compiles the theme's styles. `hugo server` needs it; the deploy installs its
+  own copy. With Homebrew: `brew tap dart-lang/dart`, `brew trust dart-lang/dart`,
+  `brew trust sass/sass`, then `brew install sass/sass/sass`.
+
 ## Clone
 
 The theme is a git submodule, so clone with:

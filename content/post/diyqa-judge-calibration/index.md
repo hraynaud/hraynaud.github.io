@@ -1,8 +1,8 @@
 ---
-title: "TODO: article title"
+title: "To P.I.M.P. A Butterly effect"
 date: 2026-12-27
 draft: true   # set to false to publish; then uncomment ARTICLE-LINK in content/projects/diyqa/index.md
-description: "TODO: one-line summary shown in post lists and link previews"
+description: "LLM Prompting, Impedance Mismatches, Policies and dealing with the butterfly effect"
 tags: ["llm-evals", "llm-as-judge"]
 ---
 
