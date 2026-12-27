@@ -2,7 +2,8 @@
 title = "TODO: your name"
 author = "TODO: your name"
 description = "TODO: one-line tagline"
-# profilePicture = "images/profile.jpg"  # TODO: add static/images/profile.jpg, then uncomment
+profilePicture = "images/profile.png"  # TODO: placeholder; replace static/images/profile.png with your photo
+favicon = "favicons/"  # TODO: placeholder icons in static/favicons/; replace with your own
 keywords = "llm evals, llm-as-judge, ai engineering"
 mainSections = ["post"]
 doNotLoadAnimations = false
