@@ -1,0 +1,17 @@
+# Generates /portfolio/. One entry per project; add the article link when it's published.
+portfolioitems:
+  - title: Projects
+    portfolioitem:
+      - name: diyqa
+        link: /projects/diyqa/
+        linktext: Read the write-up
+        description: >-
+          Synthetic DIY repair Q&A with a calibrated LLM judge: generate, gate, hand-label,
+          judge, analyze, iterate.
+        tags:
+          - Python
+          - LLM evals
+          - Pydantic
+        status: Finished
+        start: '2026'
+        end: '2026'
