@@ -3,3 +3,5 @@ resources/_gen/
 .hugo_build.lock
 .DS_Store
 .superpowers/
+# Planning notes and setup guides, kept local
+docs/
